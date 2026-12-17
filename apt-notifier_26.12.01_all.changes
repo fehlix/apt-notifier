@@ -1,0 +1,60 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Wed, 16 Dec 2026 18:52:16 -0500
+Binary: apt-notifier
+Source: apt-notifier
+Architecture: all source
+Version: 26.12.01
+Distribution: mx
+Urgency: medium
+Maintainer: fehlix <fehlix@mxlinux.org>
+Changed-By: fehlix <fehlix@mxlinux.org>
+Description: 
+ apt-notifier - tray applet to notify of system and application updates
+Changes:
+ apt-notifier (26.12.01) mx; urgency=medium
+ .
+   * Hardening of log viewers and config handling,
+     thanks to oz9un for the report.
+   * Log viewers: reworked, start at the latest run, clearer layout,
+     less in secure mode, use pkexec only when needed.
+   * Config values are shell-quoted for the helper scripts.
+   * Reload and upgrade always run in the user terminal.
+   * Remote sessions (RDP, SSH): reload and upgrade with admin password.
+   * polkit: log viewer prompts show the log viewer name.
+   * Translations update.
+Original-Maintainer: Kent Mathern <maintainer@mepiscommunity.org>
+Checksums-Sha1: 
+ 9ae552148783c45484d7ce1e0e7f8fcdbd5f5d4e 1593 apt-notifier_26.12.01.dsc
+ c43d16eb0a97baf6b4e3348a306b6307b0cba7a5 137752 apt-notifier_26.12.01.tar.xz
+ a405797c5feeea7a9b4109385a9df0ef16c9162f 306428 apt-notifier_26.12.01_all.deb
+ f4df37928f1e4e7870887b37cee837e584e74389 7577 apt-notifier_26.12.01_amd64.buildinfo
+Checksums-Sha256: 
+ e6a045bcf9ac14a3c4b81f270670c89d7638871b620e137b7d80ba1aecd5a6ee 1593 apt-notifier_26.12.01.dsc
+ 2da7837b23f1466e0305fa3141eb400828937f8b7b5dc9c2e050f8679fd25616 137752 apt-notifier_26.12.01.tar.xz
+ 5a84030bbcc446596ec6c452a57ea884fe70b396e1d6e7b7ac75274e5dca44ae 306428 apt-notifier_26.12.01_all.deb
+ 330431691fa49503dd6f45074e382f4b6491108698e1866848ed79de5f267fdb 7577 apt-notifier_26.12.01_amd64.buildinfo
+Files: 
+ 7751f1a075876595e208ee9aa5a60750 1593 admin optional apt-notifier_26.12.01.dsc
+ 4883345bedee7d71218e5271bdeb7295 137752 admin optional apt-notifier_26.12.01.tar.xz
+ 621d816d3878112b9ccbdac649fec7d6 306428 admin optional apt-notifier_26.12.01_all.deb
+ e4205dfb9e1365b3f3820ed7bf9271bb 7577 admin optional apt-notifier_26.12.01_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEgRnC8/wKXRM2S0xLL1ePG6ydm+kFAmsjzaoACgkQL1ePG6yd
+m+ks0A//WhFr1DJ6SvUfNbxQtawsHpXpS+jHwNNVehDx7Cq78m4CL+MtzV0dTsIc
+sWg4bChBTfzAvNZuOxt9kyW4H89WyXKFfL774aYHJawUecp1kHyiG1t3orYGeGq5
+9I+ZkTSifFRo896hKMjvSBy2eWurankUumkS0uRHQ4xyHTJNMlMOwkGYbmteC2rB
+CjLOwFhIlBDwRGF7KAXQwdM9oN1kA/d6/ayd2MiPAdLpwEb7TFCTlwifHVMCmR8y
+wPMRmsLfJkJp8zEaA97VS3EADWclxTl+BnriDvGxhshBdSSO1DBwxI1KdVfS18ig
+EAcwdDEH/wZZ5sPDz0q/1rAO3O55+wNBi2hhfiPJdd01YyzdhQKUmlhWXXJYnHwO
+C0+CStJomOSGGMFqKVeIjc4SE/G4cgD06oDjmz0KpEwLJXRiLMXUsCtihXr3EO+B
+kcTzLVo6a7c+croINxIURrkf6/r9KDf2PAP5xJEC4hZKuNMlfLNjEo6K8bzUZzTb
+NLWSiGfmb33nE7j85bBoOanpL96VwmR15+XC5r7YJJ38h7GaShU+6Yf70r8aB4RT
+qWicZZAODSo5eXA/6ZgNBPiG6CEa+xMoyqRqBe86e8gvQ7vP2yPp98FFKoqK0x45
+LDt5Kgg3s1KYLzdZ5kjbHjncbBxbUxyqqIUQ12SO91cr+1+cKCg=
+=Jde/
+-----END PGP SIGNATURE-----
